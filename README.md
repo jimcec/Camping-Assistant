@@ -1,6 +1,6 @@
 # Campground Assistant
 
-A Python desktop application with a dark-themed conversational GUI for discovering federal campgrounds across the United States. Built with Tkinter, the Recreation.gov RIDB API, Photon geocoding, and a modular ZeroMQ microservice architecture.
+A Python desktop application with a conversational GUI for discovering federal campgrounds across the United States. Built with Tkinter, the Recreation.gov RIDB API, Photon geocoding, and a modular ZeroMQ microservice architecture.
 
 ## Features
 
